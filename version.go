@@ -16,4 +16,4 @@
 // Please migrate to that module. This repository will be archived.
 package cloudhsm
 
-const Version = "0.4.0"
+const Version = "0.4.1"
