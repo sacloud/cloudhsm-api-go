@@ -1,5 +1,8 @@
 # Changelog
 
+## [v0.4.1](https://github.com/sacloud/cloudhsm-api-go/compare/v0.4.0...v0.4.1) - 2026-08-03
+- update README for repository transition by @shyouhei in https://github.com/sacloud/cloudhsm-api-go/pull/54
+
 ## [v0.4.0](https://github.com/sacloud/cloudhsm-api-go/compare/v0.3.0...v0.4.0) - 2026-03-10
 - Use SAKURA_* env instead of SAKURACLOUD_*  by @yamamoto-febc in https://github.com/sacloud/cloudhsm-api-go/pull/28
 - [feat] use saclient-go by @shyouhei in https://github.com/sacloud/cloudhsm-api-go/pull/34
